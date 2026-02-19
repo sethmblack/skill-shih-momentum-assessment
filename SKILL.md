@@ -3,7 +3,7 @@ name: shih-momentum-assessment
 description: Evaluate strategic momentum - the accumulation of potential energy and the timing of its release. Determine whether forces are properly concentrated and whether the moment for action has arrived.
 license: MIT
 metadata:
-  version: 1.0.4966
+  version: 1.0.4967
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
